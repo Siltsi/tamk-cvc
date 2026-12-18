@@ -1,0 +1,64 @@
+# ==========================================
+# KiCad project - generated and temporary files
+# ==========================================
+
+# Temporary files
+*.000
+*.tmp
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-bak
+*-bak*
+*~
+~*
+_autosave-*
+#auto_saved_files#
+fp-info-cache
+
+# Lock files
+*.lck
+
+# ==========================================
+# Local project settings
+# ==========================================
+
+# User-specific KiCad settings
+*.kicad_prl
+
+# ==========================================
+# Backups and history
+# ==========================================
+
+# KiCad backup directories
+*-backups/
+**/*-backups/*.zip
+
+# Local recovery and backup directories
+_restore_backup_*/
+cvc-backups/
+
+# Editor history
+.history/
+
+# ==========================================
+# Generated intermediate files
+# ==========================================
+
+# Netlists
+*.net
+
+# Autorouter files
+*.dsn
+*.ses
+
+# ==========================================
+# Generated BOM and manufacturing output
+# ==========================================
+
+# Exported BOM files
+bom/
+
+# Gerber and drill files
+gerbers/

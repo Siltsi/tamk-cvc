@@ -1,0 +1,227 @@
+(footprint "TRANS_IRLML6344TRPBF"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 1.554 -2.845 0)
+		(layer "F.SilkS")
+		(uuid "08534f55-e2d0-4f91-91e0-970e103510f5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TRANS_IRLML6344TRPBF"
+		(at 11.079 2.845 0)
+		(layer "F.Fab")
+		(uuid "01d103f4-3f1a-4ccc-8033-b1f26d02375b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3c7d9209-63db-4adc-aeef-7f8b6aebe764")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6d060c8e-9700-474d-ad7d-8a5aed0377c4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.079 1.46)
+		(end 0.65 1.46)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "177f44bb-859f-4804-8570-a0da26eaa941")
+	)
+	(fp_line
+		(start 0.65 -1.46)
+		(end -0.079 -1.46)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "10ae1ea0-e0d0-41da-b0af-fdd0956fd21c")
+	)
+	(fp_line
+		(start 0.65 -0.721)
+		(end 0.65 -1.46)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "469a0fd8-42d9-48ea-9f27-953edc0e5eaf")
+	)
+	(fp_line
+		(start 0.65 1.46)
+		(end 0.65 0.721)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "64c37b89-7120-4f7e-8e40-7ebc89775539")
+	)
+	(fp_circle
+		(center -2.135 -0.95)
+		(end -2.035 -0.95)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "054f305b-d9a3-4fde-894d-bbb81122d317")
+	)
+	(fp_line
+		(start -1.621 -1.71)
+		(end -1.621 1.71)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "002f8438-c188-49e3-959a-7bc1bb9d2ec2")
+	)
+	(fp_line
+		(start -1.621 1.71)
+		(end 1.621 1.71)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ecf6ddda-b224-4aba-8d0a-bf8ce5d00b39")
+	)
+	(fp_line
+		(start 1.621 -1.71)
+		(end -1.621 -1.71)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6c1cd54a-ee64-482f-ae83-2fde94e401af")
+	)
+	(fp_line
+		(start 1.621 1.71)
+		(end 1.621 -1.71)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a4d4ff8c-a1ac-4600-8c07-0194128362d8")
+	)
+	(fp_line
+		(start -0.65 -1.46)
+		(end -0.65 1.46)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c67906a5-5ce8-4897-86e2-b2a0f370022c")
+	)
+	(fp_line
+		(start -0.65 1.46)
+		(end 0.65 1.46)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e3f9d961-21a6-45c2-8eac-924062cbb2d0")
+	)
+	(fp_line
+		(start 0.65 -1.46)
+		(end -0.65 -1.46)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "18c25196-26a2-47b4-a8ac-1cfc7cb8844e")
+	)
+	(fp_line
+		(start 0.65 1.46)
+		(end 0.65 -1.46)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7d1d754d-be60-4d44-bf84-40a54ed59a70")
+	)
+	(fp_circle
+		(center -2.135 -0.95)
+		(end -2.035 -0.95)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "97533565-33db-4216-9b64-4b497a419065")
+	)
+	(pad "1" smd rect
+		(at -0.885 -0.95)
+		(size 0.972 0.802)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "30805605-d52e-462d-b156-cd321f5aa823")
+	)
+	(pad "2" smd rect
+		(at -0.885 0.95)
+		(size 0.972 0.802)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "f5d18024-d4fa-4306-9240-6d2f7d8398b1")
+	)
+	(pad "3" smd rect
+		(at 0.885 0)
+		(size 0.972 0.802)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "9f2e9f1d-32c9-49dd-8ca8-dcda53cbe7e9")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/IRLML6344TRPBF.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)
